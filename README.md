@@ -2,7 +2,7 @@
 
 This software will read out a M-BUS slave device connected to an Arduino UNO R4 oder Adafruit Metro board equipped with our [Arduino M-BUS Master shield](https://www.hwhardsoft.de/english/projects/m-bus-arduino-shield/).
 
-![My image](https://github.com/HWHardsoft/emonMbus/assets/3049858/ced0fc9a-9ee6-4e34-9a0c-d57d86f6fc5c)
+![My image]((https://github.com/HWHardsoft/M-BUS-Master-for-Arduino-UNO/blob/main/Media/Arduino_MBUS_Master_Shield.jpg)
 
 
 ## Data decoding
